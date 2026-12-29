@@ -1,4 +1,4 @@
-from main import create_expense, add_expense, get_total
+from expense_cli import create_expense, add_expense, get_total
 
 
 def test_create_expense():

@@ -11,7 +11,7 @@ A clean, modular Python command-line expense tracker with input validation, JSON
 ## How to Run
 
 ```bash
-python main.py
+python expense_cli.py
 ```
 
 ## How to Run Tests
